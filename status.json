@@ -1,17 +1,17 @@
 {
   "raining": false,
   "condition": "Partly cloudy",
-  "last_checked": "2026-11-28T13:28:48Z",
+  "last_checked": "2026-11-28T21:13:12Z",
   "forecast": [
     {
       "date": "2026-11-29",
-      "condition": "Partly cloudy",
-      "chance": 73,
-      "likely_stream": true
+      "condition": "Rain",
+      "chance": 36,
+      "likely_stream": false
     },
     {
       "date": "2026-11-30",
-      "condition": "Rain showers",
+      "condition": "Rain",
       "chance": 100,
       "likely_stream": true
     },
