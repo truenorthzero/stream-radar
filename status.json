@@ -1,24 +1,24 @@
 {
   "raining": false,
   "condition": "Partly cloudy",
-  "last_checked": "2026-12-07T12:59:11Z",
+  "last_checked": "2026-12-08T02:52:41Z",
   "forecast": [
     {
       "date": "2026-12-08",
       "condition": "Snow",
-      "chance": 30,
+      "chance": 21,
       "likely_stream": false
     },
     {
       "date": "2026-12-09",
       "condition": "Partly cloudy",
-      "chance": 31,
+      "chance": 16,
       "likely_stream": false
     },
     {
       "date": "2026-12-10",
       "condition": "Partly cloudy",
-      "chance": 3,
+      "chance": 1,
       "likely_stream": false
     }
   ]
