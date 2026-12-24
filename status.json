@@ -1,7 +1,7 @@
 {
-  "raining": true,
-  "condition": "Drizzle",
-  "last_checked": "2026-12-24T08:35:49Z",
+  "raining": false,
+  "condition": "Partly cloudy",
+  "last_checked": "2026-12-24T15:53:25Z",
   "forecast": [
     {
       "date": "2026-12-25",
@@ -18,7 +18,7 @@
     {
       "date": "2026-12-27",
       "condition": "Drizzle",
-      "chance": 9,
+      "chance": 10,
       "likely_stream": false
     }
   ]
