@@ -1,7 +1,7 @@
 {
   "raining": false,
   "condition": "Clear sky",
-  "last_checked": "2026-12-30T19:18:02Z",
+  "last_checked": "2026-12-31T00:35:59Z",
   "forecast": [
     {
       "date": "2026-12-31",
@@ -12,13 +12,13 @@
     {
       "date": "2027-01-01",
       "condition": "Snow",
-      "chance": 21,
+      "chance": 33,
       "likely_stream": false
     },
     {
       "date": "2027-01-02",
       "condition": "Snow",
-      "chance": 24,
+      "chance": 23,
       "likely_stream": false
     }
   ]
