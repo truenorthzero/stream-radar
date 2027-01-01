@@ -1,12 +1,12 @@
 {
   "raining": false,
   "condition": "Partly cloudy",
-  "last_checked": "2027-01-01T10:07:08Z",
+  "last_checked": "2027-01-01T18:06:17Z",
   "forecast": [
     {
       "date": "2027-01-02",
-      "condition": "Partly cloudy",
-      "chance": 1,
+      "condition": "Foggy",
+      "chance": 2,
       "likely_stream": false
     },
     {
