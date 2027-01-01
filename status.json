@@ -1,22 +1,22 @@
 {
   "raining": false,
-  "condition": "Clear sky",
-  "last_checked": "2027-01-01T02:33:31Z",
+  "condition": "Partly cloudy",
+  "last_checked": "2027-01-01T10:07:08Z",
   "forecast": [
-    {
-      "date": "2027-01-01",
-      "condition": "Partly cloudy",
-      "chance": 14,
-      "likely_stream": false
-    },
     {
       "date": "2027-01-02",
       "condition": "Partly cloudy",
-      "chance": 4,
+      "chance": 1,
       "likely_stream": false
     },
     {
       "date": "2027-01-03",
+      "condition": "Partly cloudy",
+      "chance": 0,
+      "likely_stream": false
+    },
+    {
+      "date": "2027-01-04",
       "condition": "Partly cloudy",
       "chance": 0,
       "likely_stream": false
