@@ -1,12 +1,12 @@
 {
   "raining": false,
   "condition": "Clear sky",
-  "last_checked": "2026-12-31T21:46:53Z",
+  "last_checked": "2027-01-01T02:33:31Z",
   "forecast": [
     {
       "date": "2027-01-01",
       "condition": "Partly cloudy",
-      "chance": 12,
+      "chance": 14,
       "likely_stream": false
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "date": "2027-01-03",
-      "condition": "Clear",
+      "condition": "Partly cloudy",
       "chance": 0,
       "likely_stream": false
     }
